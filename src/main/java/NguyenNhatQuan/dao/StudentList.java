@@ -22,8 +22,8 @@ public class StudentList {
 
      String sql = "SELECT * FROM students ORDER BY id";
      try(Statement stmt = connection.createStatement();
-         ResultSet rs = stmt.executeQuery(sql);
      ) {
+         ResultSet rs = stmt.executeQuery(sql);
         while(rs.next()) {
             Student student = new Student(
                     rs.getInt("id"),
